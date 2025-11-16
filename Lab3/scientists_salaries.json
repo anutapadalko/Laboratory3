@@ -1,0 +1,42 @@
+{
+  "Faculty": "Faculty of Computer Science",
+  "Year": 2025,
+  "Scientists": [
+    {
+      "Id": 1,
+      "FullName": "Ivanenko Ivan Ivanovych",
+      "Faculty": "FCS",
+      "Department": "Software Engineering",
+      "Position": "Professor",
+      "BaseSalary": 45000,
+      "Bonus": null,
+      "StartDate": "2018-09-01",
+      "EndDate": null,
+      "IsActive": true
+    },
+    {
+      "Id": 2,
+      "FullName": "Petrenko Petro Petrovych",
+      "Faculty": "FCS",
+      "Department": "Computer Science",
+      "Position": "Associate Professor",
+      "BaseSalary": 32000,
+      "Bonus": 3000,
+      "StartDate": "2020-02-01",
+      "EndDate": "2024-01-31",
+      "IsActive": false
+    },
+    {
+      "Id": 3,
+      "FullName": "Shevchenko Olha Mykolaivna",
+      "Faculty": "FCS",
+      "Department": "Applied Math",
+      "Position": "Senior Lecturer",
+      "BaseSalary": 25000,
+      "Bonus": null,
+      "StartDate": "2021-09-01",
+      "EndDate": null,
+      "IsActive": true
+    }
+  ]
+}

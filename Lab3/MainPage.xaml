@@ -1,0 +1,60 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    x:Class="Lab3.MainPage"
+    Title="JSON Dispatcher">
+
+    <VerticalStackLayout Padding="10" Spacing="10">
+
+        <HorizontalStackLayout Spacing="8">
+            <Button Text="Open JSON" Clicked="OnOpenJsonClicked"/>
+            <Button Text="Save" Clicked="OnSaveClicked"/>
+            <Button Text="Add" Clicked="OnAddClicked"/>
+            <Button Text="Edit" Clicked="OnEditClicked"/>
+            <Button Text="Delete" Clicked="OnDeleteClicked"/>
+            <Button Text="About" Clicked="OnAboutClicked"/>
+        </HorizontalStackLayout>
+
+        <Grid ColumnDefinitions="*,*,*" RowDefinitions="Auto">
+            <Entry x:Name="NameFilterEntry" Placeholder="Name contains..." Grid.Column="0"/>
+            <Entry x:Name="FacultyFilterEntry" Placeholder="Faculty" Grid.Column="1"/>
+            <Entry x:Name="PositionFilterEntry" Placeholder="Position" Grid.Column="2"/>
+        </Grid>
+
+        <HorizontalStackLayout>
+            <Button Text="Apply filters" Clicked="OnApplyFiltersClicked"/>
+            <Button Text="Reset" Clicked="OnResetFiltersClicked"/>
+        </HorizontalStackLayout>
+
+        <Grid ColumnDefinitions="40,*,*,*,*,*,*,*" Padding="6" BackgroundColor="#EEEEEE">
+            <Label Text="#" Grid.Column="0" FontAttributes="Bold"/>
+            <Label Text="Full Name" Grid.Column="1" FontAttributes="Bold"/>
+            <Label Text="Faculty" Grid.Column="2" FontAttributes="Bold"/>
+            <Label Text="Department" Grid.Column="3" FontAttributes="Bold"/>
+            <Label Text="Position" Grid.Column="4" FontAttributes="Bold"/>
+            <Label Text="Base" Grid.Column="5" FontAttributes="Bold"/>
+            <Label Text="Bonus" Grid.Column="6" FontAttributes="Bold"/>
+            <Label Text="Active" Grid.Column="7" FontAttributes="Bold"/>
+        </Grid>
+
+        <CollectionView x:Name="TableView" SelectionMode="Single" ItemsSource="{Binding}">
+            <CollectionView.ItemTemplate>
+                <DataTemplate>
+                    <Grid ColumnDefinitions="40,*,*,*,*,*,*,*" Padding="6">
+                        <Label Grid.Column="0" Text="{Binding Id}" />
+                        <Label Grid.Column="1" Text="{Binding FullName}" />
+                        <Label Grid.Column="2" Text="{Binding Faculty}" />
+                        <Label Grid.Column="3" Text="{Binding Department}" />
+                        <Label Grid.Column="4" Text="{Binding Position}" />
+                        <Label Grid.Column="5" Text="{Binding BaseSalary}" />
+                        <Label Grid.Column="6" Text="{Binding Bonus}" />
+                        <Label Grid.Column="7" Text="{Binding IsActive}" />
+                    </Grid>
+                </DataTemplate>
+            </CollectionView.ItemTemplate>
+        </CollectionView>
+
+        <Label x:Name="StatusLabel" Text="Ready." />
+    </VerticalStackLayout>
+</ContentPage>

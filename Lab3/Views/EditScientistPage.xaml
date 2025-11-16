@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    x:Class="Lab3.Views.EditScientistPage"
+    Title="Edit Scientist">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="16" Spacing="8">
+
+            <Entry x:Name="FullNameEntry" Placeholder="Full name"/>
+            <Entry x:Name="FacultyEntry" Placeholder="Faculty"/>
+            <Entry x:Name="DepartmentEntry" Placeholder="Department"/>
+            <Entry x:Name="PositionEntry" Placeholder="Position"/>
+            <Entry x:Name="BaseSalaryEntry" Placeholder="Base salary" Keyboard="Numeric"/>
+            <Entry x:Name="BonusEntry" Placeholder="Bonus (optional)" Keyboard="Numeric"/>
+
+            <DatePicker x:Name="StartDatePicker"/>
+            <DatePicker x:Name="EndDatePicker"/>
+
+            <HorizontalStackLayout Spacing="8" Margin="0,16,0,0">
+                <Button Text="Save" Clicked="OnSaveClicked"/>
+                <Button Text="Cancel" Clicked="OnCancelClicked"/>
+            </HorizontalStackLayout>
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>
